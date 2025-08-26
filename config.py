@@ -9,3 +9,8 @@ class Config:
     LOG_LEVEL = os.getenv("LOG_LEVEL", "INFO")
     MAXIMALLY_LOGO_URL = os.getenv("MAXIMALLY_LOGO_URL")
     DATABASE_PATH = "data/profiles.db"
+    
+    # Email Assistant Configuration
+    RESEND_API_KEY = os.getenv("RESEND_API_KEY")
+    EMAIL_FROM_ADDRESS = os.getenv("EMAIL_FROM_ADDRESS", "contact@maximally.in")
+    EMAIL_DATABASE_PATH = "data/email_assistant.db"
